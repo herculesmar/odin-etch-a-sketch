@@ -1,4 +1,3 @@
-```markdown
 # Etch-a-Sketch
 
 A browser-based **Etch-a-Sketch** drawing pad built with vanilla JavaScript, HTML, and CSS as part of [The Odin Project](https://www.theodinproject.com/) Foundations curriculum.
@@ -59,9 +58,3 @@ Building this project provided hands-on practice with dynamic DOM generation, st
 ├── style.css            # Flexbox layout, styling, and --grid-size rules
 ├── LICENSE              # Project license file
 └── README.md            # Project documentation
-
-```
-
-```
-
-```
